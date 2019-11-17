@@ -1,6 +1,6 @@
-# Les élus
+== Les élus ==
 
-Source : [liste des élus](https://www.grenoble.fr/cms_viewFile.php?idtf=14463&path=Indemnites-elus-2018.pdf)
+Source : [https://www.grenoble.fr/cms_viewFile.php?idtf=14463&path=Indemnites-elus-2018.pdf liste des élus]
 
 {| class="wikitable"
 ! style="font-weight:bold;" | Nom
@@ -46,23 +46,23 @@ Source : [liste des élus](https://www.grenoble.fr/cms_viewFile.php?idtf=14463&p
 | style="background-color:#fe996b;" | GEC
 |}
 
-Listes 2014
-- GUVPT : Grenoble Une Ville Pour Tous
-- AGPV  : Aimer Grenoble Pour Vous
-- CEG   : Croire En Grenoble
-- GBM   : Grenoble Bleu Marine
+===Listes 2014 : ===
+* GUVPT : Grenoble Une Ville Pour Tous
+* AGPV  : Aimer Grenoble Pour Vous
+* CEG   : Croire En Grenoble
+* GBM   : Grenoble Bleu Marine
 
-Groupes actuels:
-- RCGE : Rassemblement Citoyen, de la Gauche et des Ecologistes
-- RGP  : Rassemblement de Gauche et de Progrès
-- EG   : Ensemble à Gauche
-- RG   : Réussir Grenoble (inter groupe)
-- RP   : Rassemble des Patriotes
+=== Groupes actuels : ===
+* RCGE : Rassemblement Citoyen, de la Gauche et des Ecologistes
+* RGP  : Rassemblement de Gauche et de Progrès
+* EG   : Ensemble à Gauche
+* RG   : Réussir Grenoble (inter groupe)
+* RP   : Rassemble des Patriotes
 
-Soutiens 2020:
-- GEC    : Grenoble en Commmun
-- UNRSG  : Un Nouveau Regard sur Grenoble
-- GNA    : Grenoble Nouvel Air
-- LSCALC : La Société Civile avec les Citoyens
-- LP     : Les Patriotes
+=== Soutiens 2020 : ===
+* GEC    : Grenoble en Commun
+* UNRSG  : Un Nouveau Regard sur Grenoble
+* GNA    : Grenoble Nouvel Air
+* LSCALC : La Société Civile avec les Citoyens
+* LP     : Les Patriotes
 
