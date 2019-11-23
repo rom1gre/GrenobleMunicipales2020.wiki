@@ -8,6 +8,13 @@ Source : [https://www.grenoble.fr/cms_viewFile.php?idtf=14463&path=Indemnites-el
 ! style="font-weight:bold;" | Liste 2014
 ! style="font-weight:bold;" | Groupe actuel
 ! style="font-weight:bold;" | Soutien 2020
+
+|-
+| BERANGER B.
+| oui (démission)
+| CEG
+| RG
+| LSCALC
 |-
 | CARIGNON A.
 | non
