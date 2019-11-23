@@ -11,19 +11,19 @@ Source : [https://www.grenoble.fr/cms_viewFile.php?idtf=14463&path=Indemnites-el
 |-
 | CARIGNON A.
 | non
-| style="background-color:#3166ff;" | CEG
+| CEG
 | 
-| style="background-color:#010066; color:#ffffff;" | LSCALC
+| LSCALC
 |-
 | CHALAS E.
 | non
 | 
 | 
-| style="background-color:#38fff8; color:#010066;" | UNRSG
+| UNRSG
 |-
 | CHAMUSSY M.
 | oui
-| style="background-color:#3166ff;" | GEC
+| GEC
 | RG
 | 
 |-
@@ -35,15 +35,15 @@ Source : [https://www.grenoble.fr/cms_viewFile.php?idtf=14463&path=Indemnites-el
 |-
 | NOBLECOURT O.
 | non
-| style="background-color:#fd6864;" | AGPV
+| AGPV
 | 
-| style="background-color:#f438ee;" | GNA
+| GNA
 |-
 | PIOLLE E.
 | oui
-| style="background-color:#fe996b;" | GUVPT
-| style="background-color:#fe996b;" | RCGE
-| style="background-color:#fe996b;" | GEC
+| GUVPT
+| RCGE
+| GEC
 |}
 
 ===Listes 2014 : ===
